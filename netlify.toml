@@ -1,0 +1,5 @@
+[[headers]]
+  for = "/stellar.toml"
+  [headers.values]
+    Access-Control-Allow-Origin = "*"
+    Content-Type = "text/plain"
